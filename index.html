@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Mario Restaurant & Travel Tour</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* HERO SECTION */
+      .hero {
+        background: url("/back1.jpeg") center/cover no-repeat;
+        height: 90vh;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+      }
+
+      .hero-overlay {
+        background: rgba(0, 0, 0, 0.6);
+        padding: 40px;
+        border-radius: 10px;
+      }
+
+      /* TRAVEL HERO */
+      .travel-hero {
+        background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e")
+          center/cover no-repeat;
+        height: 80vh;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      footer {
+        background: #212529;
+        color: white;
+        padding: 20px;
+        text-align: center;
+      }
+
+      .menu-img {
+        height: 200px;
+        object-fit: cover;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <img src="/logo3.jpeg" width="80px" />
+        <a class="navbar-brand" href="#">Mario Resturant</a>
+
+        <button
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#menu">Menu</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero" id="home">
+      <div class="hero-overlay">
+        <h1 class="display-4">Welcome to Mario Restaurant</h1>
+
+        <p>Where you can experience the best meals in town</p>
+
+        <button class="btn btn-warning btn-lg">Check our Menu list</button>
+      </div>
+    </section>
+
+    <!-- ================= MENU SECTION ================= -->
+
+    <section class="container py-5" id="menu">
+      <h2 class="text-center mb-4">Our Menu</h2>
+
+      <div class="row">
+        <!-- Item 1 -->
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="/pizza.jpeg" class="card-img-top menu-img" />
+
+            <div class="card-body">
+              <h5 class="card-title">Pizza</h5>
+
+              <p class="card-text">
+                Serving comfort, one slice at a time and love at first bite.
+              </p>
+
+              <p class="text-warning fw-bold">#3,500.00</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="/bugger.jpeg" class="card-img-top menu-img" />
+
+            <div class="card-body">
+              <h5 class="card-title">Burger</h5>
+
+              <p class="card-text">
+                Fresh, juicy and irresistible taste made to satisfy your
+                craving.
+              </p>
+
+              <p class="text-warning fw-bold">#2,500.00</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="/paste.jpeg" class="card-img-top menu-img" />
+
+            <div class="card-body">
+              <h5 class="card-title">Pasta</h5>
+
+              <p class="card-text">
+                Where flavour meets perfection with satisfaction on a plate.
+              </p>
+
+              <p class="text-warning fw-bold">#4,000.00</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+
+    <section class="container py-5" id="about">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <img src="/about.jpeg" class="img-fluid rounded" />
+        </div>
+
+        <div class="col-md-6">
+          <h2>About Us</h2>
+
+          <p>
+            Welcome to Mario Restaurant, where good food meets good vibes. We’re
+            all about serving fresh, flavorful meals that hit different and keep
+            you coming back for more. From cheesy comfort classics to bold,
+            modern favorites, every plate is made to satisfy your cravings.
+            Mario Restaurant isn’t just a place to eat, it’s a whole experience.
+            Whether you're linking up with friends, on a chill date, or just
+            treating yourself, we’ve got the perfect space and energy for you.
+            Real ingredients. Real flavor. Real moments. Mario Restaurant is
+            where every bite feels right.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+
+    <section class="container py-5" id="contact">
+      <h2 class="text-center mb-4">Contact Us</h2>
+
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <form>
+            <input
+              type="text"
+              class="form-control mb-3"
+              placeholder="Your Name"
+            />
+
+            <input type="email" class="form-control mb-3" placeholder="Email" />
+
+            <textarea
+              class="form-control mb-3"
+              rows="4"
+              placeholder="Message"
+            ></textarea>
+
+            <button class="btn btn-dark w-100">Submit</button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <p>© 2026 Mario Resturant | All Rights Reserved</p>
+
+      <i class="bi bi-facebook me-2"></i>
+      <i class="bi bi-instagram me-2"></i>
+      <i class="bi bi-twitter"></i>
+    </footer>
+    <br />
+    <br />
+
+    <!-- ================= TRAVEL HERO ================= -->
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="#">Mario Vacation Hub</a>
+
+        <button
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#Home">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#Destinations">Destinations</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#Tour">Tour</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#Contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <section class="travel-hero text-center" id="Home">
+      <div>
+        <h1>Explore The World</h1>
+
+        <p>Discover amazing destinations</p>
+
+        <button class="btn btn-primary btn-lg">Start Your Journey</button>
+      </div>
+    </section>
+
+    <!-- ================= DESTINATIONS ================= -->
+
+    <section class="container py-5" id="Destinations">
+      <h2 class="text-center mb-4">Popular Destinations</h2>
+
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img
+              src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34"
+              class="card-img-top"
+            />
+
+            <div class="card-body">
+              <h5>Paris</h5>
+
+              <p>Experience the city of love.</p>
+
+              <button class="btn btn-primary">Learn More</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img
+              src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad"
+              class="card-img-top"
+            />
+
+            <div class="card-body">
+              <h5>Maldives</h5>
+
+              <p>Relax in tropical paradise.</p>
+
+              <button class="btn btn-primary">Learn More</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="/dubia.jpeg" class="card-img-top" />
+
+            <div class="card-body">
+              <h5>Dubai</h5>
+
+              <p>Explore luxury and adventure.</p>
+
+              <button class="btn btn-primary">Learn More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ACCORDION ================= -->
+
+    <section class="container py-5" id="Tour">
+      <h2 class="text-center mb-4">Tour Packages</h2>
+
+      <div class="accordion" id="tourAccordion">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button"
+              data-bs-toggle="collapse"
+              data-bs-target="#tour1"
+            >
+              Beach Tour
+            </button>
+          </h2>
+
+          <div id="tour1" class="accordion-collapse collapse show">
+            <div class="accordion-body">Enjoy relaxing beach vacations.</div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              data-bs-toggle="collapse"
+              data-bs-target="#tour2"
+            >
+              Mountain Tour
+            </button>
+          </h2>
+
+          <div id="tour2" class="accordion-collapse collapse">
+            <div class="accordion-body">
+              Explore beautiful mountain scenery.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+
+    <section class="container py-5" id="Contact">
+      <h2 class="text-center mb-4">Contact Us</h2>
+
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <form>
+            <input
+              type="text"
+              class="form-control mb-3"
+              placeholder="Your Name"
+            />
+
+            <input type="email" class="form-control mb-3" placeholder="Email" />
+
+            <textarea
+              class="form-control mb-3"
+              rows="4"
+              placeholder="Message"
+            ></textarea>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+      <p>© 2026 Mario Vacation Hub | All Rights Reserved</p>
+
+      <i class="bi bi-facebook me-2"></i>
+      <i class="bi bi-instagram me-2"></i>
+      <i class="bi bi-twitter"></i>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
